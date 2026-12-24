@@ -10,6 +10,14 @@
 
 A one-page A4 resume for registered and enrolled nurses and graduate nurses applying in hospitals, aged care and community health in Australia and New Zealand. A licence and registration strip sits under the header, each job carries a shifts-and-wards line (ward, beds, nurse-to-patient ratio), and clinical placements are set in a compact ruled table. One humanist sans in soft slate blue, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for registered and enrolled nurses and graduate nurses applying in hospitals, aged care and community health in Australia and New Zealand.
+
+## Keywords
+
+Lanyard resume template, Lanyard resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
